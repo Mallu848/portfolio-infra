@@ -1,6 +1,6 @@
 output "website_url" {
-  description = "Public URL of the S3 static website (HTTP only)."
-  value       = "http://${aws_s3_bucket_website_configuration.site.website_endpoint}"
+  description = "HTTPS URL served by CloudFront."
+  value       = "https://${aws_cloudfront_distribution.site.domain_name}"
 }
 
 output "bucket_name" {
