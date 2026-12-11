@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang='en'>
+<head>
+  <meta charset='utf-8'>
+  <meta name='viewport' content='width=device-width, initial-scale=1'>
+  <title>Rohan Antony | Cloud and DevOps Engineer</title>
+  <meta name='description' content='Cloud and DevOps portfolio: Azure, Bicep, Terraform and CI/CD projects.'>
+  <link rel='stylesheet' href='style.css'>
+</head>
+<body>
+  <header class='hero'>
+    <p class='eyebrow'>Chicago, IL</p>
+    <h1>Rohan Antony</h1>
+    <p class='tagline'>Senior IT Support Analyst moving into Cloud and DevOps engineering. I build secure, repeatable infrastructure as code.</p>
+    <nav>
+      <a href='#projects'>Projects</a>
+      <a href='#experience'>Experience</a>
+      <a href='#certifications'>Certifications</a>
+      <a href='#contact'>Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id='about'>
+      <h2>About</h2>
+      <p>I have spent four years in IT support at Auto Approve, a remote auto refinance company, where I was promoted to Senior IT Support Analyst. I am turning that foundation into a cloud engineering career: Azure and AWS, infrastructure as code, and automated deployments. I hold a Bachelor's degree in Management Information Systems from DePaul University.</p>
+    </section>
+
+    <section id='projects'>
+      <h2>Projects</h2>
+      <div class='grid'>
+        <article class='card'>
+          <h3>Azure Landing Zone with Bicep</h3>
+          <p>A locked-down virtual network, a Key Vault and a web app defined in Bicep. The app reads its secret through a managed identity, and GitHub Actions deploys with OIDC, so no credentials are stored.</p>
+          <p class='tags'>Azure, Bicep, Key Vault, OIDC</p>
+          <a href='https://github.com/Mallu848/azure-landing-zone'>View on GitHub</a>
+        </article>
+
+        <article class='card'>
+          <h3>Home Services API with CI</h3>
+          <p>A Node.js and Express pricing API with Jest tests, an 80 percent coverage gate and a required GitHub Actions check on every pull request.</p>
+          <p class='tags'>Node.js, Jest, GitHub Actions</p>
+          <a href='https://github.com/Mallu848/home-services-api'>View on GitHub</a>
+        </article>
+
+        <article class='card'>
+          <h3>IT Ops Status Dashboard</h3>
+          <p>A dashboard that shows the health of IT services at a glance, built to cut the time it takes to see what is down.</p>
+          <p class='tags'>Monitoring, Dashboard</p>
+          <a href='https://github.com/Mallu848/it-ops-status-dashboard'>View on GitHub</a>
+        </article>
+
+        <article class='card'>
+          <h3>AZ-104 Certification Exam Trainer</h3>
+          <p>A web-based AZ-104 exam simulator with AI-generated practice questions grounded in Microsoft Learn documentation. It weights questions toward weak domains and saves progress between sessions, and it runs on Netlify behind a backend API proxy.</p>
+          <p class='tags'>AZ-104, AI, Netlify</p>
+          <a href='https://github.com/Mallu848/AZ-104-Trainer-v2'>View on GitHub</a>
+        </article>
+
+        <article class='card'>
+          <h3>This Website, Built with Terraform</h3>
+          <p>This site is hosted in an S3 bucket that Terraform creates, configures and uploads to. One command builds it, and one command tears it down.</p>
+          <p class='tags'>AWS S3, Terraform, IAM</p>
+          <a href='https://github.com/Mallu848/portfolio-infra'>View on GitHub</a>
+        </article>
+      </div>
+    </section>
+
+    <section id='experience'>
+      <h2>Experience</h2>
+      <h3>Senior IT Support Analyst, Auto Approve</h3>
+      <p class='tags'>Remote, Chicago | 4 years</p>
+      <ul>
+        <li>Administer the Jamf-managed Macs and enroll and manage iOS devices.</li>
+        <li>Manage ChromeOS policies and Google Workspace for the company.</li>
+        <li>Support Linux and Windows systems and run containers in a pipeline.</li>
+        <li>Helped Auto Approve reach SOC 2 compliance through multiple networking and infrastructure projects.</li>
+      </ul>
+    </section>
+
+    <section id='certifications'>
+      <h2>Certifications</h2>
+      <ul class='chips'>
+        <li>Microsoft Azure Administrator (AZ-104)</li>
+        <li>Microsoft Azure Fundamentals (AZ-900)</li>
+        <li>Microsoft Azure AI Fundamentals (AI-900)</li>
+        <li>CompTIA Network+</li>
+        <li>CompTIA Security+</li>
+      </ul>
+    </section>
+
+    <section id='skills'>
+      <h2>Skills</h2>
+      <ul class='chips'>
+        <li>Azure</li>
+        <li>AWS</li>
+        <li>Bicep</li>
+        <li>Terraform</li>
+        <li>GitHub Actions</li>
+        <li>Azure DevOps</li>
+        <li>PowerShell</li>
+        <li>Python</li>
+        <li>Linux</li>
+        <li>Windows Server</li>
+        <li>Jamf</li>
+        <li>Google Workspace</li>
+      </ul>
+    </section>
+
+    <section id='contact'>
+      <h2>Contact</h2>
+      <p>
+        <a href='https://www.linkedin.com/in/rohan-antony-896184144/'>LinkedIn</a> |
+        <a href='https://github.com/Mallu848'>GitHub</a> |
+        <a href='mailto:rohanantony848@gmail.com'>Email</a>
+      </p>
+    </section>
+  </main>
+
+  <footer>
+    <p>Hosted on AWS S3 and deployed with Terraform.</p>
+  </footer>
+</body>
+</html>
