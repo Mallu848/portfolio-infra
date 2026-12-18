@@ -2,7 +2,7 @@
 
 My portfolio website, hosted on AWS and defined entirely in Terraform. One command builds the whole thing: a private S3 bucket, a CloudFront distribution that serves it over HTTPS, and every page uploaded from the `site` folder.
 
-**Live site:** https://YOUR-DISTRIBUTION.cloudfront.net
+**Live site:** https://d26hqrxl1jc3g1.cloudfront.net
 
 ## Architecture
 
